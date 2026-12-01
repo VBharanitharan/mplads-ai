@@ -1,0 +1,22 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+dist/
+*.db
+.pytest_cache/
+
+# Environment and secrets
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments
+.venv/
+venv/
+.pytest_cache/
+
+# Build and tooling
+build/
+coverage/

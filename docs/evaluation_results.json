@@ -1,0 +1,250 @@
+{
+ "seed42_dev": {
+  "label": "SYNTHETIC BENCHMARK ONLY - not real-world performance",
+  "n_works": 1463,
+  "engines": {
+   "cost": {
+    "precision": 0.594,
+    "recall": 0.95,
+    "f1": 0.731,
+    "fpr": 0.019,
+    "tp": 38,
+    "fp": 26,
+    "fn": 2,
+    "tn": 1366,
+    "evaluated_on": 1432
+   },
+   "duplicate": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "tp": 78,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1385,
+    "evaluated_on": 1463
+   },
+   "payment": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "tp": 40,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1415,
+    "evaluated_on": 1455
+   },
+   "delay": {
+    "precision": 0.833,
+    "recall": 1.0,
+    "f1": 0.909,
+    "fpr": 0.006,
+    "tp": 40,
+    "fp": 8,
+    "fn": 0,
+    "tn": 1415,
+    "evaluated_on": 1463
+   },
+   "evidence": {
+    "precision": 0.941,
+    "recall": 1.0,
+    "f1": 0.97,
+    "fpr": 0.001,
+    "tp": 32,
+    "fp": 2,
+    "fn": 0,
+    "tn": 1398,
+    "evaluated_on": 1432
+   },
+   "iot": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "tp": 20,
+    "fp": 0,
+    "fn": 0,
+    "tn": 236,
+    "evaluated_on": 256
+   }
+  },
+  "overall_alert_rule": {
+   "precision": 0.879,
+   "recall": 0.992,
+   "f1": 0.932,
+   "fpr": 0.028,
+   "tp": 248,
+   "fp": 34,
+   "fn": 2,
+   "tn": 1179
+  },
+  "overall_band_medium_plus_only": {
+   "precision": 1.0,
+   "recall": 0.004,
+   "f1": 0.008,
+   "fpr": 0.0,
+   "tp": 1,
+   "fp": 0,
+   "fn": 249,
+   "tn": 1213
+  },
+  "top_k_precision": {
+   "25": 0.92,
+   "50": 0.96,
+   "100": 0.98
+  },
+  "n_anomalies": 250,
+  "recall_at_k": {
+   "50": 0.192,
+   "100": 0.392,
+   "150": 0.576
+  },
+  "per_scenario_flag_rate": {
+   "advance_legit": 0.0,
+   "cost_outlier": 0.95,
+   "data_error": 0.0,
+   "documented_delay_legit": 0.8,
+   "duplicate": 1.0,
+   "iot_connectivity_legit": 0.0,
+   "iot_inactive": 1.0,
+   "iot_location_mismatch": 1.0,
+   "iot_maintenance_legit": 0.0,
+   "legit_undocumented": 0.7,
+   "normal": 0.012,
+   "payment_gap": 1.0,
+   "phased_legit": 0.0,
+   "photo_location_mismatch": 1.0,
+   "repeated_photo": 1.0,
+   "special_spec_legit": 0.6,
+   "split_work": 1.0,
+   "stalled_delay": 1.0
+  },
+  "detection_coverage_3plus_engines": 1.0
+ },
+ "seed7_heldout": {
+  "label": "SYNTHETIC BENCHMARK ONLY - not real-world performance",
+  "n_works": 1679,
+  "engines": {
+   "cost": {
+    "precision": 0.598,
+    "recall": 0.942,
+    "f1": 0.731,
+    "fpr": 0.021,
+    "tp": 49,
+    "fp": 33,
+    "fn": 3,
+    "tn": 1546,
+    "evaluated_on": 1631
+   },
+   "duplicate": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "tp": 98,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1581,
+    "evaluated_on": 1679
+   },
+   "payment": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "tp": 52,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1617,
+    "evaluated_on": 1669
+   },
+   "delay": {
+    "precision": 0.825,
+    "recall": 1.0,
+    "f1": 0.904,
+    "fpr": 0.007,
+    "tp": 52,
+    "fp": 11,
+    "fn": 0,
+    "tn": 1616,
+    "evaluated_on": 1679
+   },
+   "evidence": {
+    "precision": 0.933,
+    "recall": 1.0,
+    "f1": 0.966,
+    "fpr": 0.002,
+    "tp": 42,
+    "fp": 3,
+    "fn": 0,
+    "tn": 1599,
+    "evaluated_on": 1644
+   },
+   "iot": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "tp": 26,
+    "fp": 0,
+    "fn": 0,
+    "tn": 280,
+    "evaluated_on": 306
+   }
+  },
+  "overall_alert_rule": {
+   "precision": 0.879,
+   "recall": 0.991,
+   "f1": 0.931,
+   "fpr": 0.032,
+   "tp": 319,
+   "fp": 44,
+   "fn": 3,
+   "tn": 1313
+  },
+  "overall_band_medium_plus_only": {
+   "precision": 1.0,
+   "recall": 0.003,
+   "f1": 0.006,
+   "fpr": 0.0,
+   "tp": 1,
+   "fp": 0,
+   "fn": 321,
+   "tn": 1357
+  },
+  "top_k_precision": {
+   "25": 0.92,
+   "50": 0.88,
+   "100": 0.92
+  },
+  "n_anomalies": 322,
+  "recall_at_k": {
+   "50": 0.137,
+   "100": 0.286,
+   "150": 0.438
+  },
+  "per_scenario_flag_rate": {
+   "advance_legit": 0.077,
+   "cost_outlier": 0.942,
+   "data_error": 0.0,
+   "documented_delay_legit": 0.846,
+   "duplicate": 1.0,
+   "iot_connectivity_legit": 0.0,
+   "iot_inactive": 1.0,
+   "iot_location_mismatch": 1.0,
+   "iot_maintenance_legit": 0.0,
+   "legit_undocumented": 0.769,
+   "normal": 0.012,
+   "payment_gap": 1.0,
+   "phased_legit": 0.0,
+   "photo_location_mismatch": 1.0,
+   "repeated_photo": 1.0,
+   "special_spec_legit": 0.538,
+   "split_work": 1.0,
+   "stalled_delay": 1.0
+  },
+  "detection_coverage_3plus_engines": 1.0
+ }
+}

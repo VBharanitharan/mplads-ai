@@ -1,0 +1,22 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base {
+  html { font-size: 18px; }
+  body { @apply bg-paper text-slate-900 font-sans antialiased leading-relaxed; }
+  h1 { @apply font-serif text-2xl font-semibold text-navy-900 tracking-tight; }
+  h2 { @apply font-serif text-base font-semibold text-navy-900; }
+  h3 { @apply font-sans text-xs font-semibold uppercase tracking-wider text-navy-700; }
+}
+@layer components {
+  .card { @apply bg-white border border-rule rounded-[3px] p-4 shadow-[0_1px_0_rgba(11,42,74,.06)]; }
+  .card > h2:first-child { @apply pb-2 mb-3 border-b border-rule; }
+  .btn { @apply px-4 py-2 rounded-[3px] text-sm font-semibold bg-navy-900 text-white border border-navy-950 hover:bg-navy-700 disabled:opacity-40 disabled:cursor-not-allowed; }
+  .btn-ghost { @apply px-4 py-2 rounded-[3px] text-sm font-semibold text-navy-900 bg-white border border-navy-900 hover:bg-slate-100 disabled:opacity-40; }
+  .input { @apply border border-slate-400 rounded-[3px] px-3 py-2 text-[15px] bg-white focus:outline-none focus:ring-2 focus:ring-navy-700/40 focus:border-navy-700; }
+  .badge { @apply inline-block px-2 py-0.5 text-xs font-semibold uppercase tracking-wide border rounded-[2px]; }
+  .num { @apply font-mono tabular-nums; }
+  .stat { @apply bg-white border border-rule border-t-[3px] border-t-navy-900 rounded-[3px] p-3; }
+  table.data thead th { @apply bg-navy-900 text-white; }
+}
+th { @apply text-left text-xs uppercase tracking-wider font-semibold px-3 py-2 text-slate-600; }
+td { @apply px-3 py-3 text-[15px] border-t border-slate-200; }
+tbody tr:nth-child(even) td { background: #fafaf7; }
